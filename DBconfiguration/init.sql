@@ -7,7 +7,6 @@ CREATE TABLE usuarios (
     fecha_nacimiento DATE
 );
 
-
 -- Tabla para almacenar usuarios y contraseñas
 CREATE TABLE credenciales(
     id_credencial SERIAL PRIMARY KEY,
